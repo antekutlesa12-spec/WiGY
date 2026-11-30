@@ -1,2 +1,5 @@
-# WiGY
-WiGY – Everything. Connected.
+<<<<<<< HEAD
+Tvoj lokalni README
+=======
+README s GitHuba
+>>>>>>> ...
