@@ -1,0 +1,2 @@
+# WiGY
+WiGY – Everything. Connected.
